@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Delivery Form</title>
+<link rel="stylesheet" href="detail.css">
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Delivery Details</h2>
+
+    <form>
+        
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter phone number" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Address</label>
+        <textarea placeholder="Enter full address" required></textarea>
+
+        <label>City</label>
+        <input type="text" placeholder="City" required>
+
+        <label>Pin Code</label>
+        <input type="text" placeholder="Pin Code" required>
+
+        <label>Delivery Option</label>
+        <select>
+            <option>Standard Delivery (3-5 days)</option>
+            <option>Express Delivery (1-2 days)</option>
+            <option>Same Day Delivery</option>
+        </select>
+
+        <label>Payment Method</label>
+        <div class="radio-group">
+            <label><input type="radio" name="payment"> Cash on Delivery</label>
+            <label><input type="radio" name="payment"> UPI</label>
+            <label><input type="radio" name="payment"> Card</label>
+        </div>
+
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+
+</body>
+</html>
+</body>
+</html>
